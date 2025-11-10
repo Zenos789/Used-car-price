@@ -28,7 +28,7 @@ def get_options_from_prefix(prefix):
     options.insert(0, 'Other (ไม่ระบุ / ไม่มีในลิสต์)')
     return sorted(list(set(options)))
 
-st.title("🚗 โปรแกรมทำนายราคารถยนต์มือสองอัจฉริยะ")
+st.title("🚗 โปรแกรมทำนายราคารถยนต์มือสอง")
 
 try:
     st.image("car_banner.jpg", use_column_width=True) 
